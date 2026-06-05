@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Arielle Gigliany</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d0d0d;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    header h1 span { color: #e94560; }
+
+    header p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      color: #a0a0b0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: #161622;
+      border: 1px solid #2a2a3a;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(233, 69, 96, 0.2);
+      border-color: #e94560;
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      padding: 32px 24px 16px;
+      background: #1e1e30;
+    }
+
+    .card-body { padding: 20px 24px 28px; flex: 1; }
+
+    .card-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #e94560;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: #888;
+      line-height: 1.6;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 20px 24px 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #e94560;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.85rem;
+      color: #444;
+    }
+
+    footer a { color: #e94560; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Portfólio <span>Arielle Gigliany</span></h1>
+  <p>Sites desenvolvidos como projetos de prática em design e front-end</p>
+</header>
+
+<main class="grid">
+
+  <a class="card" href="dr-almeida/index.html">
+    <div class="card-icon">⚖️</div>
+    <div class="card-body">
+      <div class="card-tag">Advocacia</div>
+      <div class="card-title">Dr. Almeida</div>
+      <div class="card-desc">Site institucional para escritório de advocacia com design sóbrio e profissional.</div>
+    </div>
+    <span class="card-link">Ver site →</span>
+  </a>
+
+  <a class="card" href="studio-belle/index.html">
+    <div class="card-icon">💅</div>
+    <div class="card-body">
+      <div class="card-tag">Estética</div>
+      <div class="card-title">Studio Belle</div>
+      <div class="card-desc">Página para salão de beleza com estética elegante e foco em agendamento.</div>
+    </div>
+    <span class="card-link">Ver site →</span>
+  </a>
+
+  <a class="card" href="aria-moda/index.html">
+    <div class="card-icon">👗</div>
+    <div class="card-body">
+      <div class="card-tag">Moda</div>
+      <div class="card-title">Aria Moda Feminina</div>
+      <div class="card-desc">Loja virtual de moda feminina com catálogo de produtos e identidade visual moderna.</div>
+    </div>
+    <span class="card-link">Ver site →</span>
+  </a>
+
+  <a class="card" href="nutri-leveza/index.html">
+    <div class="card-icon">🥗</div>
+    <div class="card-body">
+      <div class="card-tag">Saúde</div>
+      <div class="card-title">Nutri Leveza</div>
+      <div class="card-desc">Site para consultório de nutrição com informações de serviços e consultas online.</div>
+    </div>
+    <span class="card-link">Ver site →</span>
+  </a>
+
+  <a class="card" href="burguer-noir/index.html">
+    <div class="card-icon">🍔</div>
+    <div class="card-body">
+      <div class="card-tag">Restaurante</div>
+      <div class="card-title">Burguer Noir</div>
+      <div class="card-desc">Site para hamburgueria artesanal com cardápio, atmosfera e reservas online.</div>
+    </div>
+    <span class="card-link">Ver site →</span>
+  </a>
+
+</main>
+
+<footer>
+  Desenvolvido por <a href="https://github.com/Gigliany" target="_blank">Arielle Gigliany</a> &mdash; 2025
+</footer>
+
+</body>
+</html>
